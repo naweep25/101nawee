@@ -1,0 +1,7 @@
+{
+  "name": "Ufriend - AI Learning Platform",
+  "description": "Your friendly AI learning companion with personalized courses and interactive tutoring.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
